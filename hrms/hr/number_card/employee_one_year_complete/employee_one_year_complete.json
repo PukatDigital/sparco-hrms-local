@@ -1,0 +1,22 @@
+{
+ "creation": "2025-10-08 16:57:19.739862",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "filters_json": "{\"to_date\":\"2025-10-01\",\"from_date\":\"2024-10-01\"}",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 0,
+ "is_standard": 1,
+ "label": "Employee One Year Complete",
+ "modified": "2025-10-08 16:57:19.860973",
+ "modified_by": "Administrator",
+ "module": "HR",
+ "name": "Employee One Year Complete",
+ "owner": "Administrator",
+ "report_field": "days_left_for_anniversary",
+ "report_function": "Sum",
+ "report_name": "Employee Work Anniversary",
+ "show_percentage_stats": 1,
+ "stats_time_interval": "Daily",
+ "type": "Report"
+}

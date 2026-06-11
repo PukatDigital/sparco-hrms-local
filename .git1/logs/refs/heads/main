@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 d4bd0b121bd6c733e1f1f9fef1bf950ab5b00e9d Sparco <sparco@sparco.(none)> 1713272322 +0500	clone: from https://github.com/frappe/hrms.git
+d4bd0b121bd6c733e1f1f9fef1bf950ab5b00e9d 2e70b5efdc6564d3ca16494a86a6ed1aba5f560b naqeebkhan <naqeebkhan8262@gmail.com> 1781155265 +0500	commit: changes on local sparco
+2e70b5efdc6564d3ca16494a86a6ed1aba5f560b 2e70b5efdc6564d3ca16494a86a6ed1aba5f560b naqeebkhan <naqeebkhan8262@gmail.com> 1781155421 +0500	Branch: renamed refs/heads/version-15 to refs/heads/main
